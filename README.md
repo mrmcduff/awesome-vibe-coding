@@ -52,6 +52,7 @@ Vibe coding is a term introduced by Andrej Karpathy in February 2025, describing
 - [Devin](https://www.cognition.ai/) - AI software engineer by Cognition AI.
 - [Softgen](https://kortix.ai/) - AI code generation platform by Kortix AI.
 - [Apidog MCP Server](https://apidog.com/) - Tool for API-driven development that complements vibe coding workflows.
+- [DSH Explore](https://dshapp.ai/plugin) - Find and play reference projects in DeepSeek Harness, then draft a coding prompt from a remixable example.
 
 ## Advice Articles
 
